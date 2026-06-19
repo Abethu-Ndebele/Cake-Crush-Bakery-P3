@@ -1,0 +1,319 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <title>Contact</title>
+    <link rel="stylesheet" href="style.css">
+    <style>
+        /* Baby Matte Pink Color Palette */
+        :root {
+            --baby-matte-pink: #F8C8DC;    /* main soft pink */
+            --light-pink: #FCE4EC;         /* very pale pink */
+            --dusty-pink: #E8A1C6;         /* slightly deeper pink for accents */
+            --dark-pink: #C4719B;          /* darker pink for text/hover */
+            --white: #FFFFFF;
+            --text-color: #5A3E4D;         /* soft dark text for readability */
+        }
+
+        /* Basic styling for better layout */
+        body {
+            font-family: Arial, sans-serif;
+            margin: 0;
+            padding: 20px;
+            background-color: var(--light-pink);
+            color: var(--text-color);
+        }
+        nav {
+            background-color: var(--baby-matte-pink);
+            padding: 10px;
+            margin-bottom: 20px;
+            border-radius: 6px;
+        }
+        nav a {
+            color: var(--text-color);
+            margin-right: 15px;
+            text-decoration: none;
+            font-weight: 500;
+        }
+        nav a:hover {
+            color: var(--dark-pink);
+            text-decoration: underline;
+        }
+        .search-bar {
+            text-align: right;
+            margin-bottom: 20px;
+        }
+        .search-bar input {
+            padding: 6px;
+            width: 200px;
+            border: 1px solid var(--dusty-pink);
+            border-radius: 4px;
+            background-color: var(--white);
+            color: var(--text-color);
+        }
+        .search-bar button {
+            padding: 6px 12px;
+            background: var(--baby-matte-pink);
+            color: var(--text-color);
+            border: none;
+            border-radius: 4px;
+            cursor: pointer;
+        }
+        .search-bar button:hover {
+            background: var(--dusty-pink);
+        }
+        img {
+            max-width: 400px;
+            height: auto;
+            margin: 15px 0;
+            border-radius: 8px;
+        }
+        .contact-form {
+            background: var(--white);
+            padding: 20px;
+            max-width: 500px;
+            border-radius: 8px;
+            box-shadow: 0 2px 5px rgba(196, 113, 155, 0.15);
+            margin: 20px 0;
+            border: 1px solid var(--baby-matte-pink);
+        }
+        .contact-form input, .contact-form textarea {
+            width: 100%;
+            padding: 8px;
+            margin: 8px 0;
+            border: 1px solid var(--dusty-pink);
+            border-radius: 4px;
+            box-sizing: border-box;
+            background-color: var(--light-pink);
+            color: var(--text-color);
+        }
+        .contact-form input::placeholder,
+        .contact-form textarea::placeholder {
+            color: #B888A6;
+        }
+        .contact-form button {
+            background: var(--baby-matte-pink);
+            color: var(--text-color);
+            padding: 10px 15px;
+            border: none;
+            border-radius: 4px;
+            cursor: pointer;
+            font-weight: 500;
+        }
+        .contact-form button:hover {
+            background: var(--dusty-pink);
+        }
+        .error {
+            color: #D14978;
+            font-size: 0.9em;
+            margin-top: -6px;
+            margin-bottom: 8px;
+            display: none;
+        }
+        .success-message {
+            color: #8A4F7D;
+            margin-top: 10px;
+            display: none;
+            font-weight: 500;
+        }
+        .social a {
+            margin-right: 10px;
+        }
+        .social img {
+            width: 30px;
+            height: 30px;
+        }
+        /* Welcome Popup */
+        .popup-overlay {
+            position: fixed;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 100%;
+            background: rgba(196, 113, 155, 0.3);
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            z-index: 1000;
+            display: none;
+        }
+        .popup-content {
+            background: var(--white);
+            padding: 30px;
+            border-radius: 12px;
+            text-align: center;
+            max-width: 400px;
+            border: 2px solid var(--baby-matte-pink);
+            box-shadow: 0 4px 12px rgba(196, 113, 155, 0.2);
+        }
+        .popup-content h2 {
+            color: var(--dark-pink);
+        }
+        .popup-content button {
+            background: var(--baby-matte-pink);
+            color: var(--text-color);
+            border: none;
+            padding: 8px 16px;
+            border-radius: 4px;
+            cursor: pointer;
+            margin-top: 15px;
+            font-weight: 500;
+        }
+        .popup-content button:hover {
+            background: var(--dusty-pink);
+        }
+        h1, h2, h3 {
+            color: var(--dark-pink);
+        }
+    </style>
+</head>
+
+<body>
+<!DOCTYPE html>
+<html>
+<head>
+  <title>My Map</title>
+</head>
+<body>
+
+<!-- PASTE THE MAP CODE HERE -->
+<iframe src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d29258.22541232143!2d28.0259887!3d-26.2041028!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x1e950c105a4b9c6b%3A0x4418a950e050208a!2sJohannesburg!5e0!3m2!1sen!2sza!4v1781919200000!5m2!1sen!2sza" width="100%" height="450" style="border:0;" allowfullscreen loading="lazy"></iframe>
+
+</body>
+</html>
+   
+    <div id="welcomePopup" class="popup-overlay">
+        <div class="popup-content">
+            <h2>Welcome to Cake Crush Bakery!</h2>
+            <p>We’d love to hear from you — get in touch with us below.</p>
+            <button onclick="closePopup()">Got it!</button>
+        </div>
+    </div>
+
+    <nav>
+        <a href="home.html">Home</a>
+        <a href="about.html">About</a>
+        <a href="products.html">Products</a>
+        <a href="cart.html">Cart</a>
+        <a href="contact.html">Contact</a>
+        <a href="Enquiry.html">Enquiry</a>
+    </nav>
+
+    
+    <div class="search-bar">
+        <input type="text" id="searchInput" placeholder="Search our site...">
+        <button onclick="searchSite()">Search</button>
+    </div>
+
+    <h1>Contact Us</h1>
+
+    <img src="c:\Users\Student\OneDrive - ADvTECH Ltd\Pictures\Cake Crush Bakery images\Choc dripping cake.jpg" alt="Chocolate Dripping Cake">
+
+    <p>📧 cakecrush@email.com</p>
+    <p>📞 083 693 5189</p>
+
+    
+    <div class="contact-form">
+        <h3>Send Us a Message</h3>
+        <form id="contactForm">
+            <input type="text" id="name" placeholder="Your Name">
+            <div class="error" id="nameError">Please enter your name</div>
+
+            <input type="email" id="email" placeholder="Your Email">
+            <div class="error" id="emailError">Please enter a valid email address</div>
+
+            <input type="text" id="subject" placeholder="Subject">
+            <div class="error" id="subjectError">Please enter a subject</div>
+
+            <textarea id="message" placeholder="Your Message" rows="5"></textarea>
+            <div class="error" id="messageError">Please enter your message</div>
+
+            <button type="submit">Send Message</button>
+            <div class="success-message" id="successMessage">Thank you! Your message has been sent.</div>
+        </form>
+    </div>
+
+    <h2>Follow Us</h2>
+
+    <div class="social">
+        <a href="https://facebook.com"><img src="https://cdn-icons-png.flaticon.com/512/733/733547.png" alt="Facebook"></a>
+        <a href="https://instagram.com"><img src="https://cdn-icons-png.flaticon.com/512/733/733558.png" alt="Instagram"></a>
+        <a href="https://twitter.com"><img src="https://cdn-icons-png.flaticon.com/512/733/733579.png" alt="Twitter"></a>
+        <a href="https://tiktok.com"><img src="https://cdn-icons-png.flaticon.com/512/3046/3046121.png" alt="TikTok"></a>
+        <a href="https://pinterest.com"><img src="https://cdn-icons-png.flaticon.com/512/733/733646.png" alt="Pinterest"></a>
+    </div>
+
+    <script>
+        // Show welcome popup when page loads
+        window.onload = function() {
+            document.getElementById('welcomePopup').style.display = 'flex';
+        };
+
+        // Close popup function
+        function closePopup() {
+            document.getElementById('welcomePopup').style.display = 'none';
+        }
+
+        // Simple search function
+        function searchSite() {
+            const query = document.getElementById('searchInput').value.trim();
+            if (query) {
+                alert('You searched for: ' + query);
+                // You can add actual search logic here
+            } else {
+                alert('Please enter a search term.');
+            }
+        }
+
+        // Form validation and submission
+        const form = document.getElementById('contactForm');
+        form.addEventListener('submit', function(e) {
+            e.preventDefault(); // Prevent page refresh
+
+            // Reset errors
+            document.querySelectorAll('.error').forEach(el => el.style.display = 'none');
+            let isValid = true;
+
+            // Get values
+            const name = document.getElementById('name').value.trim();
+            const email = document.getElementById('email').value.trim();
+            const subject = document.getElementById('subject').value.trim();
+            const message = document.getElementById('message').value.trim();
+
+            // Validate name
+            if (name === '') {
+                document.getElementById('nameError').style.display = 'block';
+                isValid = false;
+            }
+
+            // Validate email
+            const emailRegex = /^[^\s@]+@[^\s@]+\.[^\s@]+$/;
+            if (!emailRegex.test(email)) {
+                document.getElementById('emailError').style.display = 'block';
+                isValid = false;
+            }
+
+            // Validate subject
+            if (subject === '') {
+                document.getElementById('subjectError').style.display = 'block';
+                isValid = false;
+            }
+
+            // Validate message
+            if (message === '') {
+                document.getElementById('messageError').style.display = 'block';
+                isValid = false;
+            }
+
+            // If valid — submit without refresh
+            if (isValid) {
+                // Here you could send data to server using fetch/AJAX
+                document.getElementById('successMessage').style.display = 'block';
+                form.reset(); // Clear form
+                // Hide success message after 5 seconds
+                setTimeout(() => {
+                    document.getElementById('successMessage').style.display = 'none';
+                }, 5000);
+            }
+        });
+ 
+    

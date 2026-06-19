@@ -1,0 +1,213 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Cake Crush Bakery | Enquiry Form</title>
+    <link rel="stylesheet" href="style.css">
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            font-family: 'Segoe UI', Roboto, Arial, sans-serif;
+        }
+
+        body {
+            background-color: #fff8f2;
+            padding: 20px;
+        }
+
+       
+        nav {
+            background-color: #ffffff;
+            padding: 15px;
+            border-radius: 8px;
+            box-shadow: 0 2px 6px rgba(0,0,0,0.08);
+            margin-bottom: 30px;
+            text-align: center;
+        }
+
+        nav a {
+            margin: 0 12px;
+            text-decoration: none;
+            color: #5d4037;
+            font-weight: 500;
+            transition: color 0.2s ease;
+        }
+
+        nav a:hover {
+            color: #f06292;
+        }
+
+        .form-container {
+            max-width: 650px;
+            margin: 0 auto;
+            background: #ffffff;
+            padding: 35px;
+            border-radius: 12px;
+            box-shadow: 0 3px 10px rgba(0,0,0,0.08);
+            border-top: 5px solid #f06292;
+        }
+
+        h2 {
+            text-align: center;
+            color: #5d4037;
+            margin-bottom: 25px;
+            font-size: 26px;
+        }
+
+        .form-group {
+            margin-bottom: 20px;
+        }
+
+        label {
+            display: block;
+            margin-bottom: 6px;
+            font-weight: 500;
+            color: #4e342e;
+        }
+
+        input, select, textarea {
+            width: 100%;
+            padding: 12px;
+            border: 1px solid #e0e0e0;
+            border-radius: 6px;
+            font-size: 15px;
+            background-color: #fefefe;
+        }
+
+        input:focus, select:focus, textarea:focus {
+            outline: none;
+            border-color: #f06292;
+            box-shadow: 0 0 0 2px rgba(240, 98, 146, 0.15);
+        }
+
+        textarea {
+            min-height: 120px;
+            resize: vertical;
+        }
+
+        .two-col {
+            display: flex;
+            gap: 15px;
+            flex-wrap: wrap;
+        }
+
+        .two-col > div {
+            flex: 1;
+            min-width: 240px;
+        }
+
+        button {
+            width: 100%;
+            padding: 14px;
+            background-color: #f06292;
+            color: white;
+            border: none;
+            border-radius: 6px;
+            font-size: 17px;
+            font-weight: bold;
+            cursor: pointer;
+            transition: background 0.2s ease;
+        }
+
+        button:hover {
+            background-color: #ec407a;
+        }
+
+        .note {
+            margin-top: 20px;
+            font-size: 13px;
+            color: #8d6e63;
+            text-align: center;
+        }
+    </style>
+</head>
+<body>
+
+
+<nav>
+    <a href="home.html">Home</a>
+    <a href="about.html">About</a>
+    <a href="products.html">Products</a>
+    <a href="cart.html">Cart</a>
+    <a href="contact.html">Contacts</a>
+    <a href="enquiry.html">Enquiry</a>
+</nav>
+
+<div class="form-container">
+    <h2>🧁 Cake Enquiry & Order Request</h2>
+
+    
+    <form action="https://formspree.io/f/your-real-form-id" method="POST">
+
+        <div class="form-group">
+            <label>Full Name *</label>
+            <input type="text" name="full_name" required placeholder="Your first and last name">
+        </div>
+
+        <div class="two-col">
+            <div class="form-group">
+                <label>Contact Number *</label>
+                <input type="tel" name="phone" required placeholder="e.g. 082 123 4567">
+            </div>
+            <div class="form-group">
+                <label>Email Address *</label>
+                <input type="email" name="email" required placeholder="your@email.com">
+            </div>
+        </div>
+
+        <div class="form-group">
+            <label>What are you enquiring about? *</label>
+            <select name="enquiry_type" required>
+                <option value="">-- Select an option --</option>
+                <option value="custom_cake">Custom Cake Order</option>
+                <option value="price_quote">Price Quotation</option>
+                <option value="flavors">Flavors & Fillings</option>
+                <option value="delivery">Delivery / Collection</option>
+                <option value="dietary">Dietary / Allergy Info</option>
+                <option value="bulk_order">Bulk / Corporate Order</option>
+                <option value="other">Other</option>
+            </select>
+        </div>
+
+        <div class="two-col">
+            <div class="form-group">
+                <label>Event / Collection Date</label>
+                <input type="date" name="event_date">
+            </div>
+            <div class="form-group">
+                <label>Number of Servings / Guests</label>
+                <input type="number" name="servings" min="1" placeholder="e.g. 20">
+            </div>
+        </div>
+
+        <div class="form-group">
+            <label>Cake Theme / Design Idea</label>
+            <input type="text" name="theme" placeholder="e.g. Birthday, Wedding, Floral, Cartoon">
+        </div>
+
+        <div class="form-group">
+            <label>Detailed Requirements *</label>
+            <textarea name="details" required placeholder="Tell us about flavors, colors, dietary needs, delivery location, or any special requests..."></textarea>
+        </div>
+
+        <div class="form-group">
+            <label>Preferred way to reply</label>
+            <select name="reply_method">
+                <option value="whatsapp">WhatsApp / Phone Call</option>
+                <option value="email">Email</option>
+                <option value="any">Either is fine</option>
+            </select>
+        </div>
+
+        <button type="submit">Send My Enquiry</button>
+    </form>
+
+    <p class="note">* Required fields | We respond within 24–48 hours<br>
+    Cake Crush Bakery • Johannesburg, South Africa</p>
+</div>
+
+</body>
+</html>
